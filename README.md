@@ -4,7 +4,7 @@
 **Wajir Soko** connects buyers and sellers across Wajir Town, Kenya—making it easy to browse local listings with real photos and KSh prices, and contact sellers directly via **WhatsApp** or **Phone Call**.
 
 ## 📲 Download Android App (.APK)
-👉 **Download Page:** [PASTE YOUR LIVE GITHUB PAGES LINK HERE]
+👉 **Download Page:** [https://ymk-351.github.io/wajir-soko/]
 
 ### How to Install on Android
 1. Open the download page above and tap **Download Wajir Soko (.APK)**.
